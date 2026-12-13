@@ -34,7 +34,7 @@ Vehicle-Counting-YOLOv8/
 ```
 
 ## ⚙️ Installation
-git clone https://github.com/omarahatem44/Vehicle-Counting-YOLOv8.git
+git clone https://github.com/omarhatem44/Vehicle-Counting-YOLOv8.git
 cd Vehicle-Counting-YOLOv8
 
 # Create a virtual environment (recommended)
@@ -67,6 +67,11 @@ Count: 37 vehicles
 
 ## 🤝 Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
+## 👤 Author
+
+**Omar Hatem Mohamed** · Machine Learning Engineer  
+[GitHub](https://github.com/omarhatem44) · [LinkedIn](https://www.linkedin.com/in/omar-hatem-mohamed) · oellaban03@gmail.com
 
 ## 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
